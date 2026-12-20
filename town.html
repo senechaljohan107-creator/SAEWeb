@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Town - SAÉ 14</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <!-- Menu de navigation -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="cv.html">CV</a>
+      <a href="interests.html">My Interest</a>
+      <a href="books-films.html">My Favourite books and films</a>
+      <a href="town.html">My town</a>
+      <a href="iut.html">The iut</a>
+    </nav>
+
+    <h1>My Town: Étampes</h1>
+
+    <!-- Presentation audio -->
+    <h2>Audio Presentation</h2>
+    <p>Listen to my short presentation about my town, Étampes:</p>
+    <audio controls>
+      <source src="Etampes.m4a" type="audio/mp4">
+    </audio>
+
+    <!-- Carte cliquable -->
+    <h2>Interactive Map of Étampes</h2>
+    <p>Click on the landmarks on the map below to learn more </p>
+    <img src="Etampes.webp" alt="Map of Étampes" usemap="#etampes-map" class="carte">
+
+    <map name="etampes-map">
+      <area shape="circle" coords="560,175,55" href="https://fr.wikipedia.org/wiki/Tour_de_Guinette" target="_blank" alt="Tour de Guinette" title="Tour de Guinette">
+      <area shape="circle" coords="680,218,49" href="https://fr.wikipedia.org/wiki/H%C3%B4tel_de_ville_d%27%C3%89tampes" target="_blank" alt="Hôtel de Ville" title="Hôtel de Ville">
+      <area shape="rect" coords="592,391,735,505" href="https://etampes.iledeloisirs.fr/" target="_blank" alt="Île de Loisirs" title="Île de Loisirs d'Étampes">
+    </map>
+
+  </body>
+</html>

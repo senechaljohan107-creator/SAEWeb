@@ -1,0 +1,61 @@
+/* Style  appliqué a toutes les pages */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.5;
+  text-align: center; /* Centre tout le texte et les éléments */
+}
+
+/* Style du menu de navigation */
+nav {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: black;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Sous-titres */
+h2 {
+  margin-top: 30px;
+}
+
+/* Images plus petites et centrées */
+img {
+  max-width: 300px; /* Change ce chiffre si tu les veux plus grandes ou plus petites */
+  height: auto;
+  display: block;
+  margin: 15px auto;
+}
+
+/* Vidéos  centrées */
+video, iframe {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+}
+
+/* Style uniquement pour la page d'accueil */
+.accueil nav {
+  margin-top: 250px;
+}
+
+.accueil nav a {
+  margin: 0 30px;
+}
+/* Garde la carte d'Étampes en grand format */
+/* Carte d'Étampes à sa taille d'origine pour garder les zones cliquables alignées */
+img.carte {
+  max-width: none ;
+  width: auto ;
+  height: auto ;
+}
